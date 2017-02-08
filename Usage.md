@@ -55,19 +55,19 @@ Generate a *lorem ipsum* string of defined **length**.
 #### Parameters
 **length [int]**: Length of string. Defaults to 25.
 ***
-### rand(min, max)
+### random(min, max)
 
 #### Description
 Generate a random integer, between **min** and **max**.
 
 #### Parameters
-**min [int]**: Minimum value for random number
-**max [int]**: Maximum value for random number
+**min [int]**: Minimum value for random number. Defaults to 0.
+**max [int]**: Maximum value for random number. Defaults to 100.
 ***
-### rand_datetime()
+### timestamp()
 
 #### Description
-Random datetime integer value between `now()` and a week ago.
+Random timestamp value between `now()` and a week ago.
 ***
 ### guid()
 
@@ -78,3 +78,17 @@ Generate a integer that is unique to the whole JSON object.
 
 #### Description
 Generate a integer that is unique to a [repeated](#repeat) object.
+
+***
+
+### email()
+
+#### Description
+Generate a random email.
+
+***
+
+### boolean()
+
+#### Description
+Generate a boolean value.
