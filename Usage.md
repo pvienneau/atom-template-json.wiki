@@ -92,3 +92,10 @@ Generate a random email.
 
 #### Description
 Generate a boolean value.
+
+***
+
+### name()
+
+#### Description
+Generate a random name. Returns a `first name` & `surname` combination.
