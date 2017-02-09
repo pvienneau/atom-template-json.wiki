@@ -1,1 +1,1 @@
-Welcome to the atom-json-generator wiki!
+Welcome to the atom-template-json wiki!
